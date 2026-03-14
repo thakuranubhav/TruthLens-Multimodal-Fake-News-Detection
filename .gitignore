@@ -1,0 +1,99 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+venv/
+env/
+ENV/
+my_env/
+.venv/
+.conda/
+.python-version
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints
+
+# -------------------------
+# Streamlit
+# -------------------------
+.streamlit/secrets.toml
+
+# -------------------------
+# PyTorch / Model Weights
+# -------------------------
+*.pt
+*.pth
+*.onnx
+saved_models/
+checkpoints/
+
+# -------------------------
+# Dataset Files
+# -------------------------
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.json
+
+# -------------------------
+# HuggingFace / Transformers Cache
+# -------------------------
+.cache/
+.huggingface/
+transformers_cache/
+
+# -------------------------
+# Logs
+# -------------------------
+logs/
+*.log
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# IDE Files
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# Build Files
+# -------------------------
+build/
+dist/
+*.egg-info/
+
+# -------------------------
+# Temporary Files
+# -------------------------
+temp/
+tmp/
+*.tmp
+
+# -------------------------
+# Docker
+# -------------------------
+docker-compose.override.yml
+
+# -------------------------
+# Environment Variables
+# -------------------------
+.env
+.env.*
