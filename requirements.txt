@@ -1,0 +1,8 @@
+streamlit
+torch
+transformers
+huggingface_hub
+pillow
+numpy
+pandas
+scikit-learn
